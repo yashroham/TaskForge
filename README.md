@@ -48,7 +48,7 @@ TaskForge supports four different user roles with specific permissions:
 - **Project Manager:** Creates projects, manages project members, and oversees project tasks.
 - **Team Lead:** Creates and manages tasks within assigned projects.
 - **Developer:** Views project tasks and updates the development status and description of assigned tasks.
-- **Tester:** Views assigned tasks, updates testing statuses, and reports bugs.
+- **Tester:** Views assigned tasks, updates testing statuses, and reports bugs .
 
 ## 🛠️ Tech Stack
 
